@@ -44,11 +44,12 @@ ApproveX is an enterprise-grade backend system built using **Spring Boot** to ma
 - `POST /api/users/create`
 - `GET /api/users`
 - `GET /api/users/{id}`
-- `PUT /api/users/{id}`
+- `PUT /api/users/update/{id}`
 
 ### Leave APIs
 - `POST /api/leaves/apply/{userId}`
 - `PUT /api/leaves/approve/{leaveId}/{managerId}`
+- `PUT /api/leaves/reject/{leaveId}/{managerId}`
 - `PUT /api/leaves/cancel/{leaveId}/{userId}`
 - `GET /api/leaves/pending`
 - `GET /api/leaves/user/{userId}`
@@ -68,3 +69,4 @@ CREATE DATABASE leave_engine;
 Sweta Rajak
 
 Backend Developer | Java | Spring Boot
+
