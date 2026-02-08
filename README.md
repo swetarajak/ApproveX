@@ -60,9 +60,11 @@ ApproveX is an enterprise-grade backend system built using **Spring Boot** to ma
 1. Create PostgreSQL DB:
 ```sql
 CREATE DATABASE leave_engine;
+```
+----
 
-
-👩‍💻 Author
+## 👩‍💻 Author
 
 Sweta Rajak
+
 Backend Developer | Java | Spring Boot
